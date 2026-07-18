@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chicagoevinstallandpanelupgrades.com/sitemap.xml
