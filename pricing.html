@@ -1,28 +1,88 @@
-<!DOCTYPE html><html lang="en"><head>
-<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Electrical Pricing in Chicago | Transparent Starting Prices</title>
-<meta name="description" content="Transparent electrical pricing for Chicago: panel upgrades from $3,500, EV chargers from $1,200, rewiring from $8,000, fire-hazard panels from $1,800."/>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css"/>
-</head><body><nav class="nav"><div class="wrap">
-<a class="brand" href="index.html"><span class="emblem"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><polygon points="60,4 20,58 46,58 34,96 82,40 54,40 70,4" fill="#FFD100"/></svg></span>Chicago EV Install &amp; Panel Upgrades</a>
-<div class="nav-links">
-<a href="services/index.html">Services</a><a href="service-areas/index.html">Service Areas</a>
-<a href="pricing.html">Pricing</a><a href="blog/index.html">Guides</a><a href="faq.html">FAQ</a><a href="about.html">About</a>
-<a class="nav-cta" href="tel:+17084917519">(708) 491-7519</a></div></div></nav><header class="page-hero"><div class="wrap"><span class="eyebrow on-dark">Price Guide</span><h1>Transparent pricing — no games</h1><p>Most electricians won't show prices. We will. These are honest starting points; your exact price is free and set at the walkthrough.</p></div></header><div class="trust"><div class="wrap"><span>Licensed &amp; Insured</span><span>Permits Handled</span><span>Fire-Safety Specialist</span><span>Owner-Led</span><span>Free Estimates</span></div></div>
-<section><div class="wrap"><table class="ptable"><tr><th>Service</th><th>Starting at</th></tr><tr><td>Panel &amp; service upgrade (100→200A)</td><td class="price">from $3,500</td></tr><tr><td>EV charger installation (your charger)</td><td class="price">from $1,200</td></tr><tr><td>EV charger installation (charger included)</td><td class="price">from $2,600</td></tr><tr><td>Whole-home rewiring</td><td class="price">from $8,000 ($12k–$20k typical)</td></tr><tr><td>Fire-hazard panel replacement</td><td class="price">from $1,800</td></tr><tr><td>Fire-hazard panel + 200A upgrade</td><td class="price">from $3,500</td></tr><tr><td>Panel + EV charger combo</td><td class="price">from $4,600</td></tr></table>
-<p style="color:var(--muted);margin-top:16px;max-width:760px">Final pricing depends on your home — panel location, wall access, how far the run is, and whether older wiring or a hazard-brand panel is involved. We confirm everything at a free on-site assessment before any work begins, and the permit is always included.</p></div></section>
-<section class="final"><div class="wrap"><h2>Want a number for your specific job?</h2><p>Try the instant estimator or call us.</p><a class="btn btn-yellow" href="contact.html">Get My Free Estimate</a></div></section><footer class="foot"><div class="wrap"><div class="foot-top">
-<div style="max-width:300px"><a class="brand" href="index.html"><span class="emblem"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><polygon points="60,4 20,58 46,58 34,96 82,40 54,40 70,4" fill="#FFD100"/></svg></span>Chicago EV Install</a>
-<p style="margin-top:12px">Owner-led electrical work across Chicago and the greater Chicagoland area. Licensed &amp; insured.</p></div>
-<div class="foot-col"><h4>Services</h4>
-<a href="services/panel-upgrade.html">Panel Upgrades</a><a href="services/ev-charger-installation.html">EV Chargers</a>
-<a href="services/whole-home-rewire.html">Rewiring</a><a href="services/panel-replacement.html">Fire-Hazard Panels</a>
-<a href="services/panel-ev-combo.html">Panel + EV Combo</a></div>
-<div class="foot-col"><h4>Company</h4><a href="about.html">About</a><a href="pricing.html">Price Guide</a>
-<a href="service-areas/index.html">Service Areas</a><a href="blog/index.html">Guides</a><a href="faq.html">FAQ</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a></div>
-<div class="foot-col"><h4>Contact</h4><a href="tel:+17084917519">(708) 491-7519</a><a href="mailto:jd@chicagoevpanel.com">jd@chicagoevpanel.com</a><a href="contact.html">1051 W. 34th Pl., Chicago, IL 60608</a></div>
-</div><div class="foot-bottom"><span>© 2026 Chicago EV Install and Panel Upgrades</span>
-<span>Licensed &amp; Insured · Permits Handled · Owner-Led</span></div></div></footer><div class="callbar"><a class="btn-navy" style="border:1.5px solid #3b527a" href="tel:+17084917519">Call</a>
-<a class="btn-yellow" href="contact.html">Free Estimate</a></div></body></html>
+(function(){
+  var PHONE="(708) 491-7519", TEL="+17084917519";
+  var WEB3FORMS_ACCESS_KEY="66c64ece-10f0-44b5-8589-0f54982577a6"; // paste your Web3Forms key (tied to jd@chicagoevpanel.com) to receive leads
+  var SERVICES=[
+    {id:"panel",name:"Panel & Service Upgrade",note:"100 → 200 amps",q:[
+      {id:"service",q:"Your current electrical service?",o:["60 amps","100 amps","Already 200 amps","Not sure"]},
+      {id:"ev",q:"Adding an EV charger too?",o:["No","Yes"]}]},
+    {id:"ev",name:"EV Charger Installation",note:"Level 2 / Tesla",q:[
+      {id:"charger",q:"The charger unit itself?",o:["I'll supply my own","Include a charger"]},
+      {id:"garage",q:"Where will it go?",o:["Attached garage","Detached garage","Driveway / other"]}]},
+    {id:"rewire",name:"Whole-Home Rewiring",note:"Knob-and-tube & old wiring",q:[
+      {id:"size",q:"Home size?",o:["1–2 bedrooms","3 bedrooms","4+ bedrooms"]},
+      {id:"kt",q:"Knob-and-tube or old wiring?",o:["Yes","Not sure","No"]}]},
+    {id:"hazard",name:"Fire-Hazard Panel Replacement",note:"FPE · Zinsco · fuse box",q:[
+      {id:"type",q:"What kind of panel?",o:["Federal Pacific","Zinsco","Pushmatic","Fuse box","Not sure"]},
+      {id:"upgrade",q:"Upgrade to 200A while we're at it?",o:["No","Yes"]}]},
+    {id:"combo",name:"Panel + EV Charger",note:"One visit — best value",q:[
+      {id:"charger",q:"The charger unit itself?",o:["I'll supply my own","Include a charger"]},
+      {id:"service",q:"Your current service?",o:["60 amps","100 amps","Not sure"]}]}
+  ];
+  function price(id,a){
+    if(id==="ev")return a.charger==="Include a charger"?2600:1200;
+    if(id==="combo")return a.charger==="Include a charger"?6000:4600;
+    if(id==="hazard")return a.upgrade==="Yes"?3500:1800;
+    if(id==="panel")return 3500; if(id==="rewire")return 8000; return 0;
+  }
+  var money=function(n){return "$"+n.toLocaleString("en-US")};
+  var el=document.getElementById("estimator"); if(!el)return;
+  var st={step:0,svc:null,ans:{},c:{name:"",phone:"",email:"",address:""}};
+  var C={navy:"#0F203A",navy3:"#1F3864",yellow:"#FFD100",ink:"#16233B",muted:"#5A6472",line:"#E4E8EF",soft:"#F7F8FA"};
+
+  function render(){
+    var s=SERVICES.find(function(x){return x.id===st.svc});
+    var h='<div style="font-family:Inter,sans-serif;background:#fff;border:1px solid '+C.line+';border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(15,32,58,.08)">';
+    h+='<div style="background:'+C.navy+';color:#fff;padding:18px 22px"><div style="font-family:Archivo,sans-serif;font-size:12px;letter-spacing:.12em;color:'+C.yellow+';margin-bottom:4px">FREE INSTANT ESTIMATE</div><div style="font-weight:800;font-size:19px;font-family:Archivo,sans-serif">What will your job cost?</div>';
+    if(st.step>0){h+='<div style="margin-top:10px">';for(var i=1;i<=3;i++)h+='<span style="width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:6px;background:'+(st.step>=i?C.yellow:"rgba(255,255,255,.3)")+'"></span>';h+='</div>'}
+    h+='</div><div style="padding:22px">';
+
+    if(st.step===0){
+      h+='<div style="font-size:15px;margin-bottom:14px;color:'+C.ink+'">What do you need?</div>';
+      SERVICES.forEach(function(x){
+        h+='<button data-svc="'+x.id+'" style="display:block;width:100%;text-align:left;padding:13px 16px;margin-bottom:10px;border-radius:10px;border:1.5px solid '+C.line+';background:#fff;cursor:pointer;font-family:inherit"><div style="font-weight:600;color:'+C.ink+'">'+x.name+'</div><div style="font-size:13px;color:'+C.muted+'">'+x.note+'</div></button>';
+      });
+    } else if(st.step===1){
+      s.q.forEach(function(q){
+        h+='<div style="margin-bottom:18px"><div style="font-size:15px;font-weight:600;color:'+C.ink+';margin-bottom:10px">'+q.q+'</div><div style="display:flex;flex-wrap:wrap;gap:8px">';
+        q.o.forEach(function(o){var on=st.ans[q.id]===o;
+          h+='<button data-q="'+q.id+'" data-o="'+o.replace(/"/g,"&quot;")+'" style="padding:9px 14px;border-radius:20px;font-size:14px;cursor:pointer;font-family:inherit;border:1.5px solid '+(on?C.navy:C.line)+';background:'+(on?C.navy:"#fff")+';color:'+(on?"#fff":C.ink)+'">'+o+'</button>';
+        });h+='</div></div>';
+      });
+      var done=s.q.every(function(q){return st.ans[q.id]});
+      h+='<button id="toContact" '+(done?"":"disabled")+' style="width:100%;padding:13px;border:0;border-radius:10px;font-weight:700;font-size:15px;font-family:inherit;cursor:'+(done?"pointer":"not-allowed")+';background:'+(done?C.yellow:"#E7E9ED")+';color:'+(done?C.navy:"#9AA3AE")+'">See my estimate →</button>';
+      h+='<button data-back="0" style="background:none;border:0;color:'+C.muted+';font-size:14px;cursor:pointer;margin-top:12px">← Back</button>';
+    } else if(st.step===2){
+      h+='<div style="font-size:15px;font-weight:600;color:'+C.ink+';margin-bottom:4px">Where should we send it?</div><div style="font-size:13px;color:'+C.muted+';margin-bottom:16px">Enter your info to see your starting price. We\'ll follow up to book your free on-site assessment — no obligation.</div>';
+      var f=[["name","Name *","Your name"],["phone","Phone","(___) ___-____"],["email","Email","you@email.com"],["address","Service address (optional)","Street, city"]];
+      f.forEach(function(x){h+='<label style="font-size:13px;color:'+C.muted+';display:block;margin-bottom:6px">'+x[1]+'</label><input id="f_'+x[0]+'" value="'+(st.c[x[0]]||"")+'" placeholder="'+x[2]+'" style="width:100%;padding:12px 14px;border-radius:10px;border:1.5px solid '+C.line+';font-size:15px;margin-bottom:12px;font-family:inherit;color:'+C.ink+'"/>'});
+      h+='<div id="err" style="color:#B42318;font-size:13px;margin-bottom:10px"></div>';
+      h+='<button id="submit" style="width:100%;padding:13px;border:0;border-radius:10px;font-weight:700;font-size:15px;font-family:inherit;cursor:pointer;background:'+C.yellow+';color:'+C.navy+'">Show my starting price →</button>';
+      h+='<button data-back="1" style="background:none;border:0;color:'+C.muted+';font-size:14px;cursor:pointer;margin-top:12px">← Back</button>';
+    } else {
+      var p=price(s.id,st.ans), first=(st.c.name||"there").split(" ")[0];
+      h+='<div style="text-align:center"><div style="font-size:14px;color:'+C.muted+'">'+s.name+' — starting at</div><div style="font-family:Archivo,sans-serif;font-size:48px;font-weight:800;color:'+C.navy+';line-height:1.1;margin:6px 0">'+money(p)+'</div><div style="font-size:13px;color:'+C.muted+';max-width:400px;margin:0 auto 18px">This is a typical starting point for your job type in the Chicago area — not a final quote. Your exact price is <b>free</b> and confirmed at a quick on-site assessment. We\'ll be in touch soon, '+first+'.</div><a href="tel:'+TEL+'" style="display:inline-block;background:'+C.yellow+';color:'+C.navy+';font-weight:700;text-decoration:none;padding:13px 26px;border-radius:10px">Prefer to talk? Call '+PHONE+'</a><div><button data-back="reset" style="background:none;border:0;color:'+C.muted+';font-size:14px;cursor:pointer;margin-top:14px">Start over</button></div><div style="font-size:12px;color:'+C.muted+';margin-top:14px">Licensed &amp; Insured · Permits Handled · Owner-Led · Free Estimates</div></div>';
+    }
+    h+='</div></div>';
+    el.innerHTML=h;
+    wire();
+  }
+  function wire(){
+    el.querySelectorAll("[data-svc]").forEach(function(b){b.onclick=function(){st.svc=b.getAttribute("data-svc");st.ans={};st.step=1;render()}});
+    el.querySelectorAll("[data-q]").forEach(function(b){b.onclick=function(){st.ans[b.getAttribute("data-q")]=b.getAttribute("data-o");render()}});
+    el.querySelectorAll("[data-back]").forEach(function(b){b.onclick=function(){var v=b.getAttribute("data-back");if(v==="reset"){st={step:0,svc:null,ans:{},c:{name:"",phone:"",email:"",address:""}}}else{st.step=parseInt(v)}render()}});
+    var tc=el.querySelector("#toContact"); if(tc)tc.onclick=function(){st.step=2;render()};
+    var sub=el.querySelector("#submit"); if(sub)sub.onclick=submit;
+  }
+  function submit(){
+    ["name","phone","email","address"].forEach(function(k){var i=el.querySelector("#f_"+k);if(i)st.c[k]=i.value});
+    var err=el.querySelector("#err");
+    if(!st.c.name.trim()){err.textContent="Please enter your name.";return}
+    if(!st.c.phone.trim()&&!st.c.email.trim()){err.textContent="Please add a phone or email so we can send your estimate.";return}
+    var s=SERVICES.find(function(x){return x.id===st.svc}), p=price(s.id,st.ans);
+    var payload={access_key:WEB3FORMS_ACCESS_KEY,subject:"New estimate lead — "+s.name+" (from "+st.c.name+")",from_name:"Website Estimator",replyto:st.c.email,name:st.c.name,phone:st.c.phone,email:st.c.email,address:st.c.address,service:s.name,starting_price:money(p)};
+    if(WEB3FORMS_ACCESS_KEY){fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(payload)}).catch(function(e){console.error(e)});}
+    else{console.log("LEAD (set WEB3FORMS_ACCESS_KEY to email these):",payload);}
+    st.step=3;render();
+  }
+  render();
+})();
